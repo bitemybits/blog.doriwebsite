@@ -1,0 +1,109 @@
+{
+  "id": 4,
+  "it": {
+    "slug": "quando-serve-voltura-catastale",
+    "title": "Quando è necessaria la voltura catastale?",
+    "description": "Hai ereditato o acquistato casa? Scopri come verificare l’intestazione al Catasto, leggere le ricevute e capire quando serve una domanda separata.",
+    "lead": "Nella visura della casa che hai ereditato compare ancora il nome di tuo padre. Prima di presentare una nuova domanda, controlla se la voltura è già stata richiesta e che esito ha avuto. Può bastare recuperare una ricevuta per capire il passo successivo.",
+    "sections": [
+      {
+        "title": "Cosa cambia con la voltura",
+        "paragraphs": [
+          "La voltura catastale aggiorna il nome di chi risulta titolare di un diritto su un immobile e la relativa quota. Riguarda sia i fabbricati sia i terreni. Può servire dopo una compravendita, una donazione o una successione.",
+          "Se hai firmato un rogito, chiedi al notaio che ha seguito l’atto se l’aggiornamento è già stato eseguito. Per una successione, invece, parti dalla copia della dichiarazione e dalle ricevute trasmesse dall’Agenzia delle Entrate."
+        ],
+        "items": []
+      },
+      {
+        "title": "Come controllare una successione",
+        "paragraphs": [
+          "Con la dichiarazione telematica di successione si può generalmente richiedere anche la voltura automatica. La ricevuta di registrazione della dichiarazione da sola non ti dice se il Catasto ha aggiornato tutti gli immobili."
+        ],
+        "items": [
+          "Verifica se nella dichiarazione è stata richiesta la voltura automatica.",
+          "Chiedi a chi ha inviato la pratica la ricevuta con l’esito delle volture.",
+          "Confronta gli immobili indicati nell’esito con quelli presenti nella dichiarazione. Controlla anche le quote."
+        ]
+      },
+      {
+        "title": "Se l’appartamento è aggiornato ma il box no",
+        "paragraphs": [
+          "Prendi una visura recente per ciascuna unità. Un appartamento e un’autorimessa nello stesso edificio possono avere lo stesso numero di foglio e particella, ma subalterni diversi. Confronta questi codici, perché l’indirizzo da solo può trarti in inganno.",
+          "Se il box compare nella dichiarazione ma la voltura non è andata a buon fine, leggi il motivo indicato nella ricevuta. Se invece il box manca dalla dichiarazione, chiedi di verificare la successione prima di intervenire al Catasto."
+        ],
+        "items": []
+      },
+      {
+        "title": "Voltura o correzione dei dati?",
+        "paragraphs": [
+          "Se il titolare è quello giusto ma il cognome contiene un errore, potrebbe bastare una richiesta di rettifica. Se il passaggio di titolarità non è stato registrato in Catasto, occorre capire se presentare una domanda separata. Fai controllare subito le date degli atti per verificare eventuali scadenze."
+        ],
+        "items": []
+      }
+    ],
+    "tip": "Per il primo incontro a Moncalieri porta l’atto o la dichiarazione di successione, le ricevute disponibili e una visura recente. Segna su quale immobile hai riscontrato la differenza."
+  },
+  "ro": {
+    "slug": "cand-este-necesara-actualizarea-cadastrului",
+    "title": "Când trebuie actualizat titularul în cadastrul italian?",
+    "description": "Ai cumpărat sau ai moștenit un imobil în Italia? Află ce înseamnă voltura catastale, cum verifici rezultatul și când poate fi necesară o cerere separată.",
+    "lead": "În extrasul cadastral al locuinței pe care ai moștenit-o apare în continuare numele tatălui tău. Înainte să depui o cerere nouă, verifică dacă s-a cerut deja actualizarea titularului și ce răspuns a venit. Uneori e suficient să găsești recipisa potrivită ca să afli ce ai de făcut.",
+    "sections": [
+      {
+        "title": "Ce înseamnă „voltura catastale”",
+        "paragraphs": [
+          "Prin această procedură se actualizează în cadastrul italian numele titularului unui drept asupra unui imobil și cota pe care o deține. Procedura se aplică atât clădirilor, cât și terenurilor și poate fi necesară după o vânzare, o donație sau o moștenire.",
+          "Dacă ai semnat un act la notar, întreabă-l dacă a fost deja actualizat cadastrul. În cazul unei moșteniri, caută mai întâi copia declarației de succesiune și recipisele emise de Agenzia delle Entrate."
+        ],
+        "items": []
+      },
+      {
+        "title": "Ce verifici după o succesiune",
+        "paragraphs": [
+          "De regulă, poți cere actualizarea automată a cadastrului odată cu depunerea online a declarației de succesiune. Confirmarea înregistrării declarației nu arată însă dacă s-au actualizat datele pentru fiecare imobil."
+        ],
+        "items": [
+          "Verifică în declarație dacă s-a cerut actualizarea automată a titularilor.",
+          "Cere persoanei care a depus dosarul recipisa cu rezultatul operațiunilor cadastrale, numită în italiană „esito delle volture”.",
+          "Compară imobilele din recipisă cu cele din declarație. Verifică și cotele înscrise."
+        ]
+      },
+      {
+        "title": "Apartamentul apare pe numele tău, dar garajul nu",
+        "paragraphs": [
+          "Caută câte un extras cadastral recent, numit „visura catastale”, pentru fiecare imobil. Apartamentul și garajul pot avea aceleași numere la rubricile „foglio” și „particella”, dar numere diferite la rubrica „subalterno”. Compară aceste coduri, chiar dacă adresa este aceeași.",
+          "Dacă garajul apare în declarație, dar datele cadastrale au rămas neschimbate, caută explicația pe recipisă. Dacă lipsește chiar din declarație, cere mai întâi verificarea dosarului de succesiune."
+        ],
+        "items": []
+      },
+      {
+        "title": "Schimbarea titularului sau corectarea unei erori?",
+        "paragraphs": [
+          "Dacă titularul este corect, dar numele lui e scris greșit, poate fi suficientă o cerere de rectificare. Dacă transferul dreptului nu apare în cadastru, verifică dacă trebuie depusă o cerere separată. Cere cât mai repede verificarea datelor din acte, ca să afli ce termene se aplică."
+        ],
+        "items": []
+      }
+    ],
+    "tip": "La prima întâlnire din Moncalieri, adu actul sau declarația de succesiune, recipisele disponibile și un extras cadastral recent. Notează la ce imobil ai observat diferența."
+  },
+  "sources": [
+    {
+      "it": "Agenzia delle Entrate · Guida alla voltura catastale online (PDF)",
+      "ro": "Agenzia delle Entrate · Ghid pentru actualizarea online a cadastrului (PDF)",
+      "url": "https://catastoweb.agenziaentrate.gov.it/VolturaWeb/dist/guida%20Voltura%20Web.pdf"
+    },
+    {
+      "it": "FiscoOggi · Ricevute della successione e delle volture",
+      "ro": "FiscoOggi · Recipisele pentru succesiune și actualizarea cadastrului",
+      "url": "https://www.fiscooggi.it/portale/-/nuova-dichiarazione-di-successione-e-domanda-di-volture-catastali-3"
+    },
+    {
+      "it": "FiscoOggi · Rettifica dei dati catastali",
+      "ro": "FiscoOggi · Rectificarea datelor cadastrale",
+      "url": "https://www.fiscooggi.it/portale/-/-istanza-rettifica-dati-catastali-definito-il-nuovo-servizio-telematico"
+    }
+  ],
+  "category": 1,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

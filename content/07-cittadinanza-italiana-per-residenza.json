@@ -1,0 +1,105 @@
+{
+  "id": 7,
+  "it": {
+    "slug": "cittadinanza-italiana-per-residenza",
+    "title": "Cittadinanza italiana per residenza",
+    "description": "Come ricostruire gli anni di residenza legale, verificare i redditi e preparare la documentazione linguistica per la domanda di cittadinanza.",
+    "lead": "Il primo contratto di lavoro e l’iscrizione all’anagrafe possono avere date diverse. Per preparare la domanda di cittadinanza, inizia dalla tua storia di residenza e poi raccogli i documenti fiscali degli ultimi tre anni.",
+    "sections": [
+      {
+        "title": "Quanti anni di residenza servono",
+        "paragraphs": [
+          "La durata minima cambia in base alla situazione personale. Per un adulto che vuole chiedere la cittadinanza per residenza, ecco alcuni dei casi previsti dall’articolo 9 della legge n. 91 del 1992."
+        ],
+        "items": [
+          "Quattro anni di residenza legale per chi ha la cittadinanza di uno Stato dell’Unione europea.",
+          "Dieci anni, in via ordinaria, per chi ha la cittadinanza di un Paese fuori dall’Unione europea.",
+          "Tre anni per chi è nato in Italia e rientra nella specifica ipotesi di concessione per residenza. Esistono anche altri percorsi, da valutare separatamente."
+        ]
+      },
+      {
+        "title": "Ricostruisci i passaggi da un Comune all’altro",
+        "paragraphs": [
+          "Prepara una tabella con una riga per ogni indirizzo. Indica Comune, via, data di iscrizione e data di trasferimento. Se hai cambiato casa più volte, confronta la tua ricostruzione con i dati dell’anagrafe.",
+          "Per esempio, se la residenza a Nichelino termina a marzo e quella a Moncalieri risulta da maggio, chiedi agli uffici anagrafici di verificare cosa risulta nel periodo intermedio. L’eventuale interruzione va valutata prima di calcolare la data utile."
+        ]
+      },
+      {
+        "title": "Ordina i redditi per anno",
+        "paragraphs": [
+          "Raccogli le ultime tre dichiarazioni fiscali e le Certificazioni Uniche disponibili. Per ciascun anno identifica il reddito imponibile ai fini IRPEF. Il saldo del conto corrente e l’importo netto della busta paga non ti danno questo dato.",
+          "Se intendi integrare il tuo reddito con quello di un familiare convivente, verifica che il legame di parentela sia tra quelli ammessi e prepara anche la sua documentazione fiscale."
+        ]
+      },
+      {
+        "title": "Verifica la prova di italiano",
+        "paragraphs": [
+          "In genere è richiesto almeno il livello B1. Se possiedi un titolo di studio o ritieni di rientrare in un’esenzione, controlla se la documentazione è sufficiente prima di iscriverti a un esame.",
+          "Per chi risiede in Italia, la domanda si presenta online con SPID o CIE. Il raggiungimento dei requisiti temporali permette di valutare la presentazione, ma la concessione dipende dall’istruttoria."
+        ]
+      }
+    ],
+    "tip": "Per il primo incontro prepara una cartellina per ogni anno fiscale e un foglio con tutti gli indirizzi. Segna con un punto interrogativo le date che devi ancora verificare."
+  },
+  "ro": {
+    "slug": "cetatenie-italiana-pe-baza-resedintei",
+    "title": "Cetățenia italiană pe baza reședinței",
+    "description": "Cum verifici anii de reședință legală în Italia, veniturile din ultimii trei ani și documentele care dovedesc nivelul de italiană.",
+    "lead": "Data primului contract de muncă poate fi diferită de cea la care ai fost luat în evidență la primărie. Începe cu istoricul adreselor la care ai avut reședința în Italia, apoi adună documentele fiscale pentru ultimii trei ani.",
+    "sections": [
+      {
+        "title": "De câți ani de reședință ai nevoie",
+        "paragraphs": [
+          "Perioada minimă depinde de situația ta. Pentru adulții care solicită cetățenia italiană pe baza reședinței, articolul 9 din Legea italiană nr. 91 din 1992 prevede, printre altele, următoarele situații."
+        ],
+        "items": [
+          "Patru ani de reședință legală dacă ai cetățenia unui stat membru al Uniunii Europene.",
+          "De regulă, zece ani dacă ai cetățenia unei țări din afara Uniunii Europene.",
+          "Trei ani dacă te-ai născut în Italia și te încadrezi în prevederea specială pentru acordarea cetățeniei pe baza reședinței. Există și alte proceduri, care se analizează separat."
+        ]
+      },
+      {
+        "title": "Cum verifici mutările între localități",
+        "paragraphs": [
+          "Fă un tabel în care treci pe rând fiecare adresă. Notează localitatea, strada, data înregistrării și data mutării. Dacă te-ai mutat de mai multe ori, compară datele cu cele de la evidența populației, numită în Italia anagrafe.",
+          "De exemplu, dacă reședința din Nichelino figurează până în martie, iar cea din Moncalieri apare abia din mai, cere primăriilor să verifice ce s-a înregistrat în intervalul dintre cele două date. Clarifică eventuala întrerupere înainte de a calcula când poți depune cererea."
+        ]
+      },
+      {
+        "title": "Grupează actele de venit pe ani",
+        "paragraphs": [
+          "Adună ultimele trei declarații fiscale și documentele Certificazione Unica pe care le ai. Identifică venitul impozabil în scopuri IRPEF pentru fiecare an. Soldul contului bancar și salariul net de pe fluturaș nu îți arată acest venit.",
+          "Dacă vrei să iei în calcul și veniturile unei rude care locuiește cu tine, verifică dacă gradul de rudenie este acceptat și pregătește documentele fiscale ale acelei persoane."
+        ]
+      },
+      {
+        "title": "Cum dovedești că știi italiană",
+        "paragraphs": [
+          "În general, se cere cel puțin nivelul B1. Dacă ai o diplomă sau crezi că beneficiezi de o scutire, verifică dacă actele tale sunt suficiente înainte să te înscrii la examen.",
+          "Dacă ai reședința în Italia, depui cererea online cu SPID sau CIE. Împlinirea perioadei minime de reședință este doar una dintre condiții. Autoritățile decid după analizarea dosarului."
+        ]
+      }
+    ],
+    "tip": "Pentru prima întâlnire, pregătește câte un dosar pentru fiecare an fiscal și o foaie cu toate adresele. Pune un semn de întrebare lângă datele pe care mai ai de verificat."
+  },
+  "sources": [
+    {
+      "it": "Ministero dell’Interno · Cittadinanza per residenza, art. 9",
+      "ro": "Ministerul de Interne · Cetățenia pe baza reședinței, art. 9",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/concessione-della-cittadinanza-italiana-residenza-sul-territorio-italiano-ai-sensi-dellart-9"
+    },
+    {
+      "it": "Ministero dell’Interno · Vademecum su residenza e redditi (PDF)",
+      "ro": "Ministerul de Interne · Ghid privind reședința și veniturile (PDF)",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-06/vademecum_23_aprile_2025.pdf"
+    },
+    {
+      "it": "Ministero dell’Interno · Domanda e documenti richiesti",
+      "ro": "Ministerul de Interne · Cererea și actele necesare",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/cittadinanza-invia-la-tua-domanda"
+    }
+  ],
+  "category": 2,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,105 @@
+{
+  "id": 8,
+  "it": {
+    "slug": "controllare-stato-domanda-cittadinanza",
+    "title": "Come controllare lo stato della domanda di cittadinanza",
+    "description": "Dove leggere le comunicazioni del Ministero, a cosa serve il codice K10 e come distinguere lo stato della pratica dalla notifica su SEND.",
+    "lead": "Hai inviato la domanda di cittadinanza ma non sai se devi fare qualcosa? Accedi al portale del Ministero dell’Interno e leggi prima le comunicazioni. La breve frase sullo stato della pratica può non contenere tutte le istruzioni dell’ufficio.",
+    "sections": [
+      {
+        "title": "Dove trovi la tua domanda",
+        "paragraphs": [
+          "Se hai presentato la domanda in Italia, tieni a portata di mano la ricevuta di invio e il codice K10 o K10/C, se già assegnato. Il codice ti aiuta a identificare la pratica quando chiedi informazioni."
+        ],
+        "items": [
+          "Apri il Portale Servizi del Ministero dell’Interno e accedi con il tuo SPID o la tua CIE.",
+          "Seleziona Cittadinanza e cerca la voce Comunicazioni/stato pratica.",
+          "Apri i messaggi e gli allegati della domanda che ti interessa. Salva una copia dei documenti importanti."
+        ]
+      },
+      {
+        "title": "Se compare una richiesta di integrazione",
+        "paragraphs": [
+          "Leggi il testo completo e segnati tre cose. Quale documento manca? Entro quando devi rispondere? Dove devi caricare o inviare il file? Segui le indicazioni della comunicazione e conserva la prova dell’invio.",
+          "Per esempio, se ti viene richiesta una pagina mancante di un certificato, controlla se l’ufficio vuole il solo foglio o una nuova scansione dell’intero atto. Se il messaggio è ambiguo, chiedi chiarimenti prima della scadenza."
+        ]
+      },
+      {
+        "title": "Se la pratica non compare",
+        "paragraphs": [
+          "Controlla che la ricevuta confermi l’invio e che tu abbia usato la tua identità digitale. Per un problema tecnico rivolgiti all’assistenza del portale. Se invece hai una domanda sul procedimento, usa i recapiti ufficiali del Ministero o dell’ufficio competente.",
+          "Non inviare una seconda domanda solo perché la prima non è visibile. Annota la data dell’accesso e l’eventuale messaggio di errore."
+        ]
+      },
+      {
+        "title": "Quando arriva il decreto",
+        "paragraphs": [
+          "Per le domande per residenza o matrimonio presentate in Italia, il Ministero notifica i provvedimenti tramite SEND, la piattaforma delle notifiche digitali. Controlla l’atto ricevuto per conoscere l’esito e la data di notifica.",
+          "Se ricevi il decreto di concessione, contatta subito l’ufficio di stato civile del Comune di residenza. Di norma il giuramento va prestato entro sei mesi dalla notifica. Prenota per tempo, senza aspettare gli ultimi giorni."
+        ]
+      }
+    ],
+    "tip": "Se hai bisogno di aiuto per leggere una comunicazione, porta in studio la ricevuta e il testo completo, inclusi gli allegati. Tieni per te password, PIN e codici di accesso temporanei."
+  },
+  "ro": {
+    "slug": "verificare-stadiu-cerere-cetatenie-italiana",
+    "title": "Cum verifici stadiul cererii de cetățenie italiană",
+    "description": "Unde găsești mesajele Ministerului de Interne, la ce folosește codul K10 și cum deosebești stadiul dosarului de notificarea oficială prin SEND.",
+    "lead": "Ai depus cererea de cetățenie și vrei să știi dacă mai ai ceva de făcut? Intră pe portalul Ministerului de Interne italian și citește mai întâi mesajele primite. În descrierea scurtă a stadiului dosarului s-ar putea să nu apară toate instrucțiunile.",
+    "sections": [
+      {
+        "title": "Unde găsești cererea",
+        "paragraphs": [
+          "Dacă ai depus cererea în Italia, ține la îndemână dovada depunerii și codul K10 sau K10/C, dacă l-ai primit deja. Codul ajută autoritățile să identifice dosarul atunci când le ceri informații."
+        ],
+        "items": [
+          "Deschide Portale Servizi al Ministerului de Interne italian și autentifică-te cu propriul SPID sau cu cartea electronică de identitate italiană (CIE).",
+          "Alege Cittadinanza și caută rubrica Comunicazioni/stato pratica.",
+          "Deschide mesajele și fișierele atașate cererii tale. Păstrează o copie a documentelor importante."
+        ]
+      },
+      {
+        "title": "Dacă ți se cere să completezi dosarul",
+        "paragraphs": [
+          "Citește mesajul integral și notează răspunsul la trei întrebări. Ce document lipsește? Până când trebuie să răspunzi? Unde trebuie să încarci sau să trimiți fișierul? Urmează instrucțiunile primite și păstrează dovada trimiterii.",
+          "De exemplu, dacă lipsește o pagină dintr-un certificat, verifică dacă trebuie să trimiți doar pagina respectivă sau să scanezi din nou întregul document. Dacă nu este clar, cere lămuriri înainte să expire termenul."
+        ]
+      },
+      {
+        "title": "Dacă dosarul nu apare",
+        "paragraphs": [
+          "Verifică dacă ai primit confirmarea depunerii și dacă te-ai autentificat cu propria identitate digitală. Pentru o problemă tehnică, apelează la serviciul de asistență al portalului. Pentru întrebări despre dosar, folosește datele oficiale de contact ale ministerului sau ale autorității competente.",
+          "Dacă nu vezi dosarul în cont, evită să depui încă o cerere. Notează când ai încercat să accesezi portalul și ce mesaj de eroare a apărut."
+        ]
+      },
+      {
+        "title": "Când primești decretul",
+        "paragraphs": [
+          "Pentru cererile depuse în Italia pe baza reședinței sau prin căsătorie, ministerul comunică deciziile prin SEND, platforma de notificări digitale. Citește actul pentru a afla rezultatul și verifică data oficială a notificării.",
+          "Dacă primești decretul de acordare a cetățeniei, contactează imediat serviciul de stare civilă al primăriei unde ai reședința. De regulă, ai șase luni de la notificare pentru a depune jurământul. Fă programarea din timp."
+        ]
+      }
+    ],
+    "tip": "Dacă ai nevoie de ajutor ca să înțelegi un mesaj, adu la birou dovada depunerii, mesajul complet și anexele. Păstrează pentru tine parola, PIN-ul și codurile temporare de acces."
+  },
+  "sources": [
+    {
+      "it": "Ministero dell’Interno · Accedi al Portale Servizi",
+      "ro": "Ministerul de Interne · Accesează Portale Servizi",
+      "url": "https://portaleservizi.dlci.interno.it/"
+    },
+    {
+      "it": "Ministero dell’Interno · Consulta la pratica e richiedi informazioni",
+      "ro": "Ministerul de Interne · Verificarea dosarului și solicitarea de informații",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/cittadinanza-consulta-la-pratica"
+    },
+    {
+      "it": "Ministero dell’Interno · Notifica tramite SEND e giuramento",
+      "ro": "Ministerul de Interne · Notificarea prin SEND și jurământul",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/ufficio-ii-cittadinanza"
+    }
+  ],
+  "category": 2,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

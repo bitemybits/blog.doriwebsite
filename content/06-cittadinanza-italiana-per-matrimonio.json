@@ -1,0 +1,105 @@
+{
+  "id": 6,
+  "it": {
+    "slug": "cittadinanza-italiana-per-matrimonio",
+    "title": "Cittadinanza italiana per matrimonio",
+    "description": "Come calcolare il periodo di attesa per la domanda di cittadinanza per matrimonio, con esempi per chi vive in Italia o all’estero.",
+    "lead": "Per capire quando puoi fare domanda, prendi nota di tre date. Quando vi siete sposati? Da quando risiedi legalmente in Italia? Il tuo coniuge era già cittadino italiano il giorno del matrimonio?",
+    "sections": [
+      {
+        "title": "Quanto tempo deve passare",
+        "paragraphs": [
+          "Se il tuo coniuge era già italiano e la tua situazione è rimasta invariata, i termini ordinari per presentare la domanda sono i seguenti. Le stesse regole si applicano alle unioni civili con cittadini italiani."
+        ],
+        "items": [
+          "Se vivi in Italia, occorrono almeno due anni di residenza legale continuativa in Italia dopo le nozze.",
+          "Se risiedi all’estero, il termine ordinario è di tre anni dal matrimonio.",
+          "In presenza di figli nati o adottati dalla coppia i termini si dimezzano. Si passa a un anno in Italia e a diciotto mesi all’estero."
+        ]
+      },
+      {
+        "title": "Un esempio per chi vive a Moncalieri",
+        "paragraphs": [
+          "Immagina di risiedere legalmente a Moncalieri dal 2021 e di aver sposato una persona già italiana il 15 maggio 2024. Se la residenza è proseguita senza interruzioni e non si applica la riduzione per i figli, i due anni maturano il 15 maggio 2026.",
+          "Questa è la data in cui raggiungi il requisito temporale. La valutazione della domanda comincia dopo la presentazione."
+        ]
+      },
+      {
+        "title": "Se nel frattempo è cambiato qualcosa",
+        "paragraphs": [
+          "Se il coniuge ha acquisito la cittadinanza per naturalizzazione dopo il matrimonio, il calcolo parte dalla naturalizzazione. Se avete trasferito la residenza tra Italia ed estero, ricostruite i periodi e chiedete una verifica del termine applicabile.",
+          "Separazione personale, divorzio o annullamento possono incidere sulla domanda fino all’adozione del decreto. In caso di cambiamenti, contatta l’ufficio competente."
+        ]
+      },
+      {
+        "title": "Gli atti da recuperare prima dell’invio",
+        "paragraphs": [
+          "Se vi siete sposati all’estero, verifica che l’atto sia stato trascritto in un Comune italiano. Annota quale Comune conserva l’atto e recupera gli estremi della registrazione.",
+          "Prepara il documento d’identità, l’atto di nascita, i certificati penali richiesti e la prova della conoscenza dell’italiano, di norma almeno B1, oppure la documentazione per l’esenzione. Per la domanda dall’estero segui le istruzioni del consolato competente."
+        ]
+      }
+    ],
+    "tip": "Se vi siete sposati prima della naturalizzazione del coniuge, porta all’appuntamento anche un documento da cui risulti quando ha acquisito la cittadinanza italiana."
+  },
+  "ro": {
+    "slug": "cetatenie-italiana-prin-casatorie",
+    "title": "Cetățenia italiană prin căsătorie",
+    "description": "Vezi cum calculezi data la care poți depune cererea, când se reduce perioada de așteptare și ce verifici dacă te-ai căsătorit în străinătate.",
+    "lead": "Pentru a afla când poți depune cererea, notează trei date. Când v-ați căsătorit? De când ai reședința legală în Italia? La data căsătoriei, soțul sau soția avea deja cetățenia italiană?",
+    "sections": [
+      {
+        "title": "Cât trebuie să aștepți",
+        "paragraphs": [
+          "Dacă soțul sau soția avea deja cetățenia italiană și situația voastră a rămas aceeași, se aplică termenele de mai jos. Aceleași reguli sunt valabile și în cazul unei uniuni civile cu o persoană de cetățenie italiană."
+        ],
+        "items": [
+          "Dacă locuiești în Italia, ai nevoie de cel puțin doi ani de reședință legală neîntreruptă în Italia după căsătorie.",
+          "Dacă ai reședința în străinătate, termenul obișnuit este de trei ani de la căsătorie.",
+          "Dacă aveți copii comuni, inclusiv copii adoptați împreună, termenele se reduc la jumătate. Aștepți un an în Italia sau optsprezece luni în străinătate."
+        ]
+      },
+      {
+        "title": "Un exemplu pentru cei care locuiesc la Moncalieri",
+        "paragraphs": [
+          "Să presupunem că ai reședința legală la Moncalieri din 2021. Pe 15 mai 2024 te-ai căsătorit cu o persoană care avea deja cetățenia italiană. Dacă reședința ta a fost neîntreruptă și nu beneficiezi de reducerea termenului pentru copii, cei doi ani se împlinesc pe 15 mai 2026.",
+          "La acea dată îndeplinești condiția privind perioada de așteptare. Autoritățile încep să analizeze cererea după ce o depui."
+        ]
+      },
+      {
+        "title": "Dacă situația s-a schimbat între timp",
+        "paragraphs": [
+          "Dacă soțul sau soția a dobândit cetățenia italiană prin naturalizare după căsătorie, termenul se calculează de la data naturalizării. Dacă v-ați mutat din Italia în altă țară sau invers, notați perioadele și cereți confirmarea termenului aplicabil.",
+          "Separarea legală, divorțul sau anularea căsătoriei pot influența cererea până la emiterea decretului. Contactează autoritatea competentă dacă situația voastră se schimbă."
+        ]
+      },
+      {
+        "title": "Ce acte verifici înainte de depunere",
+        "paragraphs": [
+          "Dacă v-ați căsătorit în străinătate, verifică dacă actul de căsătorie a fost transcris în Italia. Notează primăria care a făcut transcrierea și datele de înregistrare.",
+          "Pregătește actul de identitate, certificatul de naștere, cazierele judiciare solicitate și dovada cunoașterii limbii italiene, de regulă cel puțin nivelul B1, sau actele care justifică scutirea. Dacă depui cererea din străinătate, urmează instrucțiunile consulatului competent."
+        ]
+      }
+    ],
+    "tip": "Dacă v-ați căsătorit înainte de naturalizarea soțului sau a soției, adu la întâlnire și un document care arată data dobândirii cetățeniei italiene."
+  },
+  "sources": [
+    {
+      "it": "Ministero dell’Interno · Cittadinanza per matrimonio, art. 5",
+      "ro": "Ministerul de Interne · Cetățenia prin căsătorie, art. 5",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/acquisto-della-cittadinanza-italiana-matrimonio-con-cittadino-italiano-ai-sensi-dellart-5"
+    },
+    {
+      "it": "Ministero dell’Interno · Domanda e documenti richiesti",
+      "ro": "Ministerul de Interne · Cererea și actele necesare",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/cittadinanza-invia-la-tua-domanda"
+    },
+    {
+      "it": "Consolato d’Italia a Basilea · Naturalizzazione e trascrizione del matrimonio all’estero",
+      "ro": "Consulatul Italiei la Basel · Naturalizare și transcrierea căsătoriei încheiate în străinătate",
+      "url": "https://consbasilea.esteri.it/it/servizi-consolari/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-italiana-per-matrimonio-o-unione-civile/requisiti-per-la-richiesta-della-cittadinanza/"
+    }
+  ],
+  "category": 2,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

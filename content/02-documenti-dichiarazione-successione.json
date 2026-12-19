@@ -1,0 +1,104 @@
+{
+  "id": 2,
+  "it": {
+    "slug": "documenti-dichiarazione-successione",
+    "title": "Quali documenti servono per una successione?",
+    "description": "Una lista pratica per il primo incontro al CAF. Come raccogliere i dati di familiari, conti e immobili e cosa fare se manca un certificato.",
+    "lead": "Per il primo incontro porta il tuo documento d’identità, il codice fiscale e le informazioni che hai già sulla persona deceduta. Poi dividi le carte in tre gruppi. Un fascicolo incompleto ma ordinato aiuta a capire subito cosa manca e a chi richiederlo.",
+    "sections": [
+      {
+        "title": "La persona deceduta e la famiglia",
+        "paragraphs": [
+          "Scrivi per esteso i nomi dei familiari e indica il legame di ciascuno con la persona deceduta. Uno schema a mano può aiutare a ricostruire l’albero genealogico, soprattutto se ci sono più rami familiari."
+        ],
+        "items": [
+          "Codice fiscale, ultima residenza, data e luogo del decesso. Se disponibile, porta il certificato di morte.",
+          "Dati anagrafici, indirizzi e codici fiscali dei familiari interessati e degli eventuali beneficiari indicati nel testamento.",
+          "Se pertinenti, regime patrimoniale dei coniugi, copia del testamento già pubblicato e atti di rinuncia all’eredità."
+        ]
+      },
+      {
+        "title": "Le proprietà e i risparmi",
+        "paragraphs": [
+          "Prepara un foglio per ogni immobile e uno per ogni banca o ufficio postale. Se esistono beni o conti fuori dall’Italia, segnalali al primo incontro."
+        ],
+        "items": [
+          "Per case, autorimesse e terreni raccogli gli atti di acquisto o donazione, le precedenti successioni e le visure catastali disponibili.",
+          "Per conti, libretti e investimenti chiedi all’istituto la documentazione per successione con i valori alla data del decesso. Annota anche i rapporti cointestati."
+        ]
+      },
+      {
+        "title": "I debiti e le spese documentate",
+        "paragraphs": [
+          "Se era in corso un mutuo, chiedi alla banca l’importo ancora dovuto alla data del decesso. Conserva le fatture delle spese funebri e le prove di altri debiti. La possibilità di dedurli dipende dalle condizioni previste per ciascuna voce."
+        ]
+      },
+      {
+        "title": "Cosa fare se manca un documento",
+        "paragraphs": [
+          "Questa lista serve per preparare il colloquio. Gli allegati da trasmettere dipendono dal caso e per alcuni certificati sono ammesse dichiarazioni sostitutive. Prima di ordinare copie o traduzioni, verifica quali servono davvero.",
+          "Se la dichiarazione è dovuta, il termine ordinario è di 12 mesi dall’apertura della successione, di solito dalla data del decesso. Se manca poco alla scadenza, segnala subito quali risposte stai aspettando."
+        ]
+      }
+    ],
+    "tip": "Accanto a ogni documento mancante annota la data della richiesta e il recapito dell’ufficio. Usa WhatsApp per concordare l’appuntamento e porta in studio le carte con i dati personali."
+  },
+  "ro": {
+    "slug": "acte-declaratie-succesiune-italia",
+    "title": "Ce acte îți trebuie pentru declarația de succesiune în Italia?",
+    "description": "Lista de acte pentru prima întâlnire la CAF. Cum pregătești datele despre familie, imobile și conturi și ce faci dacă îți lipsește un certificat.",
+    "lead": "La prima întâlnire adu actul tău de identitate, codul fiscal italian și informațiile pe care le ai despre persoana decedată. Împarte apoi actele în trei dosare. Chiar dacă îți lipsesc unele documente, va fi mai ușor să afli de unde le poți obține.",
+    "sections": [
+      {
+        "title": "Persoana decedată și familia",
+        "paragraphs": [
+          "Scrie numele complet al fiecărui membru al familiei și explică gradul de rudenie cu persoana decedată. O schiță a arborelui genealogic ajută mai ales când sunt implicate mai multe ramuri ale familiei."
+        ],
+        "items": [
+          "Codul fiscal italian al persoanei decedate, ultima adresă de reședință, data și locul decesului. Dacă îl ai, adu certificatul de deces.",
+          "Datele de identificare, adresele și codurile fiscale ale rudelor implicate și ale persoanelor menționate în testament ca beneficiari.",
+          "Dacă este cazul, informații despre regimul matrimonial al soților, copia testamentului deja publicat de notar și actele de renunțare la moștenire."
+        ]
+      },
+      {
+        "title": "Proprietățile și economiile",
+        "paragraphs": [
+          "Pregătește câte o fișă pentru fiecare imobil și pentru fiecare bancă sau oficiu poștal. Menționează de la început și bunurile sau conturile din România ori din alte țări."
+        ],
+        "items": [
+          "Pentru locuințe, garaje și terenuri, adună contractele de vânzare sau de donație, declarațiile de succesiune anterioare și extrasele cadastrale pe care le ai.",
+          "Pentru conturi, librete de economii și investiții, cere instituției documentele pentru succesiune cu valorile de la data decesului. Notează și conturile cu mai mulți titulari."
+        ]
+      },
+      {
+        "title": "Datoriile și cheltuielile",
+        "paragraphs": [
+          "Dacă persoana avea un credit ipotecar, cere băncii o adeverință cu suma rămasă de plată la data decesului. Păstrează facturile pentru înmormântare și documentele care dovedesc alte datorii. Pentru fiecare sumă trebuie verificat dacă sunt îndeplinite condițiile de deducere."
+        ]
+      },
+      {
+        "title": "Ce faci dacă lipsește un act",
+        "paragraphs": [
+          "Lista te ajută să pregătești prima discuție. Actele care se anexează la declarație depind de situația familiei. Anumite certificate pot fi înlocuite cu declarații pe propria răspundere. Verifică ce îți trebuie înainte să plătești pentru copii sau traduceri.",
+          "Dacă depunerea declarației este obligatorie, termenul obișnuit este de 12 luni de la deschiderea succesiunii, de regulă de la data decesului. Dacă termenul se apropie, spune de la început ce documente mai aștepți."
+        ]
+      }
+    ],
+    "tip": "Pentru fiecare act lipsă, notează când l-ai cerut și datele de contact ale instituției. Folosește WhatsApp pentru programare și adu la birou documentele cu date personale."
+  },
+  "sources": [
+    {
+      "it": "Gazzetta Ufficiale – Contenuto, allegati e termini della dichiarazione, artt. 29-31 (PDF)",
+      "ro": "Monitorul Oficial al Italiei – Conținutul declarației, anexe și termene, art. 29-31 (PDF)",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2024/10/02/231/sg/pdf#page=27"
+    },
+    {
+      "it": "Poste Italiane – Richiesta della Dichiarazione di Credito per successione",
+      "ro": "Poste Italiane – Cum soliciți documentul numit Dichiarazione di Credito",
+      "url": "https://www.poste.it/successioni/"
+    }
+  ],
+  "category": 1,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

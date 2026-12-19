@@ -1,0 +1,103 @@
+{
+  "id": 5,
+  "it": {
+    "slug": "cittadinanza-italiana-cittadini-rumeni",
+    "title": "Cittadinanza italiana per cittadini rumeni",
+    "description": "Quando puoi fare domanda in Italia e come preparare gli atti rumeni, dal certificato di nascita al cazier judiciar.",
+    "lead": "Hai un cognome sul certificato di nascita rumeno e un altro sulla carta d’identità? Prima di richiedere nuove copie o pagare una traduzione, ricostruisci il passaggio da un nome all’altro. È uno dei primi controlli utili per la domanda di cittadinanza.",
+    "sections": [
+      {
+        "title": "Quando puoi presentare la domanda",
+        "paragraphs": [
+          "Se hai la cittadinanza rumena, come cittadino dell’Unione europea puoi chiedere la cittadinanza italiana per residenza dopo almeno quattro anni di residenza legale in Italia. Devi soddisfare anche gli altri requisiti, tra cui quelli relativi al reddito e alla conoscenza dell’italiano, salvo le esenzioni previste.",
+          "Per ricostruire il periodo, annota la data di iscrizione in ciascun Comune italiano. Se hai abitato prima a Torino e poi a Moncalieri, verifica che le due registrazioni siano consecutive."
+        ]
+      },
+      {
+        "title": "Come confrontare gli atti italiani e rumeni",
+        "paragraphs": [
+          "Metti sul tavolo l’atto di nascita, il documento d’identità attuale e gli eventuali atti di matrimonio o di cambio del nome. Controlla le generalità in ogni documento."
+        ],
+        "items": [
+          "Confronta tutti i nomi, compreso l’eventuale secondo nome, e il cognome alla nascita.",
+          "Verifica che luogo e data di nascita coincidano anche con i dati registrati in Italia.",
+          "Se hai cambiato cognome, individua l’atto che documenta il cambiamento. Chiedi come riportarlo nella domanda."
+        ]
+      },
+      {
+        "title": "Cosa chiedere in Romania",
+        "paragraphs": [
+          "Il certificato penale rumeno si chiama certificat de cazier judiciar. Prima di ordinarlo, controlla quali generalità devono comparire e quanto recente deve essere. Se hai vissuto anche in altri Stati, verifica quali ulteriori certificati occorrono."
+        ]
+      },
+      {
+        "title": "Quando serve una traduzione",
+        "paragraphs": [
+          "Per gli atti pubblici coperti dal regolamento europeo, come il certificato di nascita rumeno presentato in Italia, non occorre l’apostille per provarne l’autenticità. Chiedi all’ente che rilascia il documento se puoi ottenere il modulo standard multilingue.",
+          "Il modulo va presentato insieme all’atto. Se le informazioni non sono sufficienti a comprenderlo, l’autorità può chiedere in via eccezionale una traduzione certificata."
+        ]
+      }
+    ],
+    "tip": "Per il primo incontro a Moncalieri porta anche le copie che possiedi già. Possiamo confrontare i dati in italiano o in rumeno e preparare un elenco mirato di ciò che manca."
+  },
+  "ro": {
+    "slug": "cetatenie-italiana-pentru-romani",
+    "title": "Cetățenia italiană pentru cetățenii români",
+    "description": "Află când poți depune cererea în Italia și ce trebuie să verifici în certificatul de naștere, actul de identitate și cazierul judiciar.",
+    "lead": "Ai un nume de familie în certificatul românesc de naștere și altul în cartea de identitate? Înainte să ceri duplicate sau să plătești o traducere, caută actul care dovedește schimbarea numelui. Este unul dintre primele lucruri pe care merită să le verifici.",
+    "sections": [
+      {
+        "title": "Când poți depune cererea",
+        "paragraphs": [
+          "Ca cetățean român, faci parte din categoria cetățenilor Uniunii Europene. Poți solicita cetățenia italiană pe baza reședinței după cel puțin patru ani de reședință legală în Italia. Trebuie să îndeplinești și celelalte condiții, inclusiv cele legate de venit și de cunoașterea limbii italiene, ținând cont de eventualele scutiri.",
+          "Notează când ai fost luat în evidență la fiecare primărie din Italia. Dacă ai locuit mai întâi la Torino și apoi la Moncalieri, verifică dacă între cele două înregistrări apare vreo întrerupere."
+        ]
+      },
+      {
+        "title": "Cum compari actele din România și Italia",
+        "paragraphs": [
+          "Pune alături certificatul de naștere, actul de identitate actual și, după caz, certificatul de căsătorie sau documentul care atestă schimbarea numelui."
+        ],
+        "items": [
+          "Compară toate prenumele, inclusiv al doilea prenume, și numele de familie de la naștere.",
+          "Verifică dacă data și locul nașterii coincid cu datele înregistrate în Italia.",
+          "Dacă ți-ai schimbat numele, identifică actul care justifică diferența și întreabă cum completezi rubrica din cerere."
+        ]
+      },
+      {
+        "title": "Ce soliciți din România",
+        "paragraphs": [
+          "Atunci când ți se cere un certificato penale din România, documentul se numește certificat de cazier judiciar. Verifică ce date trebuie să cuprindă și cât de recent trebuie să fie. Dacă ai locuit și în alte țări, întreabă ce alte certificate îți trebuie."
+        ]
+      },
+      {
+        "title": "Când ai nevoie de traducere",
+        "paragraphs": [
+          "Pentru actele publice care intră sub incidența regulamentului european, cum este certificatul românesc de naștere prezentat în Italia, nu ai nevoie de apostilă ca să dovedești autenticitatea documentului. Întreabă instituția emitentă dacă îți poate elibera un formular standard multilingv.",
+          "Depui formularul împreună cu certificatul. În situații excepționale, dacă informațiile nu sunt suficient de clare, autoritatea poate solicita o traducere autorizată."
+        ]
+      }
+    ],
+    "tip": "La prima întâlnire la Moncalieri, adu și copiile pe care le ai deja. Putem verifica datele împreună, în română sau italiană, și îți poți nota exact ce acte mai ai de cerut."
+  },
+  "sources": [
+    {
+      "it": "Ministero dell’Interno · Cittadinanza per residenza, art. 9",
+      "ro": "Ministerul de Interne · Cetățenia pe baza reședinței, art. 9",
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/concessione-della-cittadinanza-italiana-residenza-sul-territorio-italiano-ai-sensi-dellart-9"
+    },
+    {
+      "it": "Ambasciata d’Italia a Bucarest · Atti rumeni e variazioni di cognome",
+      "ro": "Ambasada Italiei la București · Acte românești și schimbarea numelui",
+      "url": "https://ambbucarest.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/cittadinanza-per-matrimonio-o-unione-civile-ai-sensi-dellart-5-l-91-92/3-documenti-necessari-per-la-richiesta-di-cittadinanza/"
+    },
+    {
+      "it": "Unione europea · Documenti pubblici, apostille e traduzioni",
+      "ro": "Uniunea Europeană · Acte publice, apostilă și traduceri",
+      "url": "https://europa.eu/youreurope/citizens/family/couple/getting-public-documents-accepted/index_it.htm"
+    }
+  ],
+  "category": 2,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

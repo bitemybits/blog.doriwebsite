@@ -1,0 +1,101 @@
+{
+  "id": 1,
+  "it": {
+    "slug": "costo-dichiarazione-successione-caf",
+    "title": "Quanto costa una dichiarazione di successione al CAF?",
+    "description": "Come distinguere il compenso del CAF dalle imposte di successione e dai tributi sugli immobili. Le domande da fare per ottenere un preventivo a Moncalieri.",
+    "lead": "Per capire quanto spenderai, chiedi due cifre separate. La prima è il costo dell’assistenza del CAF. La seconda è la stima delle imposte e delle altre spese legate all’eredità. A Moncalieri, per un primo preventivo, puoi partire da un elenco dei beni e delle persone coinvolte.",
+    "sections": [
+      {
+        "title": "Che cosa comprende il preventivo del CAF?",
+        "paragraphs": [
+          "Un conto corrente e due eredi richiedono verifiche diverse da quelle necessarie per una casa in comproprietà, tre terreni e un testamento. Per confrontare due proposte, controlla quali attività sono comprese nel prezzo e quali vengono addebitate a parte."
+        ],
+        "items": [
+          "Il compenso copre la verifica dei documenti, la compilazione e l’invio della dichiarazione?",
+          "Se ci sono immobili, comprende la richiesta di voltura catastale e il controllo dell’esito?",
+          "Quanto costano eventuali visure da recuperare o una modifica successiva se emerge un altro bene?"
+        ]
+      },
+      {
+        "title": "Quando si paga l’imposta di successione?",
+        "paragraphs": [
+          "Contano il valore netto della quota ricevuta e il rapporto con la persona deceduta. Per alcuni familiari è prevista una franchigia, cioè una parte della quota su cui non si paga questa imposta.",
+          "Per esempio, se una figlia riceve dal padre una quota netta imponibile di 180.000 euro, nel caso ordinario resta sotto la franchigia di un milione di euro prevista per ciascun figlio. Su quella quota non è dovuta l’imposta di successione. L’esempio riguarda solo questa imposta e non stabilisce se occorre presentare la dichiarazione."
+        ]
+      },
+      {
+        "title": "E se tra i beni c’è una casa?",
+        "paragraphs": [
+          "Per un immobile possono essere dovute le imposte ipotecaria e catastale, oltre al bollo e ad altri tributi, anche quando l’imposta di successione è pari a zero. Se un erede pensa di avere i requisiti per l’agevolazione prima casa, conviene segnalarlo prima del calcolo."
+        ]
+      },
+      {
+        "title": "Come preparare la prima richiesta",
+        "paragraphs": [
+          "Annota quanti sono i beneficiari e il grado di parentela, quanti conti e immobili conosci e se esiste un testamento. Se una banca deve ancora comunicare il saldo, chiedi quali voci del preventivo si possono già definire e quali restano provvisorie."
+        ]
+      }
+    ],
+    "tip": "Chiedi un riepilogo scritto con il costo del servizio, i tributi stimati e le spese ancora da verificare. Così puoi confrontare preventivi che includono le stesse prestazioni."
+  },
+  "ro": {
+    "slug": "cost-declaratie-succesiune-caf",
+    "title": "Cât costă declarația de succesiune la CAF în Italia?",
+    "description": "Cum deosebești tariful CAF de impozitul pe moștenire și de taxele pentru imobile. Ce să întrebi când soliciți o estimare la Moncalieri.",
+    "lead": "Când ceri o estimare, întreabă separat cât costă serviciul CAF și cât ar trebui să plătești pentru impozite, taxe și alte cheltuieli. Pentru o primă discuție la Moncalieri, poți începe cu o listă a bunurilor și a persoanelor implicate.",
+    "sections": [
+      {
+        "title": "Ce include tariful CAF?",
+        "paragraphs": [
+          "Într-un dosar cu un singur cont bancar și doi moștenitori sunt alte verificări de făcut decât într-un dosar cu o casă în coproprietate, trei terenuri și un testament. Dacă vrei să compari două oferte, întreabă ce servicii sunt incluse și pentru ce vei plăti separat."
+        ],
+        "items": [
+          "Tariful include verificarea actelor, completarea și depunerea declarației?",
+          "Pentru imobile, include și cererea de actualizare a titularilor în cadastru (voltura catastale), precum și verificarea rezultatului?",
+          "Cât ar costa obținerea unor extrase cadastrale sau modificarea declarației dacă se descoperă ulterior un alt bun?"
+        ]
+      },
+      {
+        "title": "Când se plătește impozitul pe moștenire?",
+        "paragraphs": [
+          "Contează valoarea netă a cotei primite și legătura de rudenie cu persoana decedată. Pentru anumite rude, legea italiană prevede o sumă scutită de impozit, numită franchigia.",
+          "De exemplu, o fiică moștenește de la tatăl său o cotă cu valoarea netă impozabilă de 180.000 de euro. În situația obișnuită, suma se află sub plafonul de un milion de euro prevăzut pentru fiecare copil. Pentru această cotă nu se datorează impozit pe moștenire. Obligația de a depune declarația se verifică separat."
+        ]
+      },
+      {
+        "title": "Ce se schimbă dacă moștenești o locuință?",
+        "paragraphs": [
+          "Chiar dacă impozitul pe moștenire este zero, pentru un imobil pot fi datorate impozitele numite în Italia imposta ipotecaria și imposta catastale, taxa de timbru și alte taxe. Dacă unul dintre moștenitori crede că îndeplinește condițiile pentru facilitatea fiscală prima casa, e bine să spună acest lucru înainte de calcul."
+        ]
+      },
+      {
+        "title": "Cum pregătești prima discuție",
+        "paragraphs": [
+          "Notează câți beneficiari sunt, gradul de rudenie, numărul conturilor și al imobilelor cunoscute și dacă există un testament. Dacă încă aștepți soldul de la bancă, întreabă ce costuri se pot stabili deja și ce sume rămân estimative."
+        ]
+      }
+    ],
+    "tip": "Cere în scris tariful serviciului, valoarea estimată a taxelor și lista cheltuielilor care mai trebuie verificate. Astfel poți compara oferte pentru aceleași servicii."
+  },
+  "sources": [
+    {
+      "it": "Camera dei deputati – Imposta di successione e donazione, aliquote e franchigie",
+      "ro": "Camera Deputaților din Italia – Impozitul pe moșteniri și donații, cote și scutiri",
+      "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef.html"
+    },
+    {
+      "it": "Camera dei deputati – Imposte ipotecaria e catastale e imposta di bollo",
+      "ro": "Camera Deputaților din Italia – Impozite pentru imobile și taxa de timbru",
+      "url": "https://temi.camera.it/leg19/temi/19_tl18_iva_imposte_indirette"
+    },
+    {
+      "it": "Gazzetta Ufficiale – Dichiarazione e imposte di successione, artt. 29-33 (PDF)",
+      "ro": "Monitorul Oficial al Italiei – Declarația și impozitele aferente succesiunii, art. 29-33 (PDF)",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2024/10/02/231/sg/pdf#page=27"
+    }
+  ],
+  "category": 1,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,110 @@
+{
+  "id": 9,
+  "it": {
+    "slug": "documenti-isee-dsu",
+    "title": "Quali documenti servono per l’ISEE?",
+    "description": "Prepara la DSU per l’ISEE con i dati della famiglia, l’affitto, i conti e gli immobili. Scopri quale anno considerare e cosa raccogliere anche all’estero.",
+    "lead": "In banca ti chiedono per quale anno vuoi la giacenza media. Sul contratto d’affitto, invece, trovi l’indirizzo di una casa in cui ti sei appena trasferito. Per l’ISEE ordinario servono dati di periodi diversi. Ecco come organizzare i documenti prima di venire al CAF.",
+    "sections": [
+      {
+        "title": "Scegli l’anno corretto",
+        "paragraphs": [
+          "Per ottenere l’ISEE presenti la Dichiarazione Sostitutiva Unica, abbreviata in DSU. Il nucleo familiare è quello alla data di presentazione. Per i redditi si considera di norma il secondo anno solare precedente. Per il patrimonio la data di riferimento è il 31 dicembre di quell’anno.",
+          "Per esempio, per una DSU ordinaria presentata nel 2026, i redditi sono quelli del 2024. Per il conto corrente chiedi alla banca il saldo al 31 dicembre 2024 e la giacenza media dell’intero 2024."
+        ],
+        "items": []
+      },
+      {
+        "title": "Prepara una cartella per la famiglia",
+        "paragraphs": [
+          "Indica a cosa ti serve l’ISEE. Per l’università, alcune prestazioni per minorenni o l’assistenza sociosanitaria possono servire informazioni aggiuntive."
+        ],
+        "items": [
+          "Documento d’identità del dichiarante e codici fiscali di tutti i componenti del nucleo, compresi i bambini.",
+          "Se abiti in affitto, contratto registrato con canone ed estremi di registrazione.",
+          "Targhe delle auto intestate ai componenti del nucleo e, se pertinenti, certificazioni di disabilità e dati degli assegni di mantenimento."
+        ]
+      },
+      {
+        "title": "Raccogli i dati di ogni componente",
+        "paragraphs": [
+          "Una parte delle informazioni può essere già disponibile nella DSU precompilata. Tieni a portata di mano i documenti per controllarla e integrare ciò che manca."
+        ],
+        "items": [
+          "Certificazioni Uniche, dichiarazioni dei redditi disponibili ed eventuali redditi percepiti all’estero.",
+          "Saldo e giacenza media dei conti e dei libretti. Segnala i rapporti cointestati e quelli chiusi durante l’anno di riferimento.",
+          "Dati di case e terreni, quote di proprietà e capitale residuo degli eventuali mutui alla data di riferimento."
+        ]
+      },
+      {
+        "title": "Hai ancora un conto o una casa in Romania?",
+        "paragraphs": [
+          "Segnala al CAF anche il conto che usi soltanto d’estate o la quota di un immobile ereditato insieme ai tuoi fratelli. Porta i documenti della banca estera o l’atto con le quote. Per gli importi in valuta, conserva l’indicazione della moneta originale."
+        ],
+        "items": []
+      }
+    ],
+    "tip": "Se nel frattempo hai perso il lavoro o il reddito familiare è cambiato molto, chiedi se puoi richiedere l’ISEE corrente. Per ottenerlo servono un ISEE valido e requisiti specifici."
+  },
+  "ro": {
+    "slug": "acte-necesare-isee-dsu",
+    "title": "Ce acte îți trebuie pentru ISEE?",
+    "description": "Află pentru ce an ceri soldul și media anuală a contului, ce acte aduci la CAF pentru DSU și cum pregătești documentele pentru bunurile din România.",
+    "lead": "La bancă te întreabă pentru ce an îți trebuie soldul mediu. Pe contractul de închiriere apare însă adresa la care abia te-ai mutat. Pentru ISEE, indicatorul folosit în Italia la acordarea unor beneficii sociale, informațiile se referă la perioade diferite.",
+    "sections": [
+      {
+        "title": "Pentru ce an ceri documentele?",
+        "paragraphs": [
+          "Ca să obții ISEE, depui declarația numită „Dichiarazione Sostitutiva Unica” sau DSU. Pentru ISEE obișnuit contează componența familiei la data depunerii. Veniturile sunt, de regulă, cele de acum doi ani, iar pentru bunuri și economii se ia ca reper data de 31 decembrie a acelui an.",
+          "De exemplu, pentru o DSU obișnuită depusă în 2026 se iau în calcul veniturile din 2024. Cere băncii soldul la 31 decembrie 2024 și soldul mediu pe tot anul 2024, numit „giacenza media annua”."
+        ],
+        "items": []
+      },
+      {
+        "title": "Pregătește dosarul familiei",
+        "paragraphs": [
+          "Spune de la început pentru ce îți trebuie ISEE. Pentru facultate, anumite prestații destinate minorilor sau servicii de asistență socială și medicală pot fi necesare date suplimentare."
+        ],
+        "items": [
+          "Actul de identitate al persoanei care depune declarația și codurile fiscale italiene ale tuturor membrilor familiei incluși în DSU, inclusiv ale copiilor.",
+          "Dacă stai cu chirie, contractul cu valoarea chiriei și datele de înregistrare.",
+          "Numerele de înmatriculare ale mașinilor deținute de membrii familiei și, după caz, certificatele de dizabilitate și informații despre pensia de întreținere."
+        ]
+      },
+      {
+        "title": "Strânge actele pentru fiecare persoană",
+        "paragraphs": [
+          "Unele informații pot apărea deja în declarația precompletată. Păstrează documentele la îndemână ca să verifici datele și să completezi ce lipsește."
+        ],
+        "items": [
+          "Certificatele de venit din Italia (Certificazione Unica), declarațiile fiscale disponibile și actele privind eventualele venituri din alte țări.",
+          "Soldul la sfârșit de an și soldul mediu anual pentru conturi și librete de economii. Menționează conturile comune și pe cele închise în anul de referință.",
+          "Datele locuințelor și terenurilor, cota deținută și capitalul rămas de rambursat din eventualele credite ipotecare la data de referință."
+        ]
+      },
+      {
+        "title": "Mai ai un cont sau o locuință în România?",
+        "paragraphs": [
+          "Menționează și contul pe care îl folosești doar în vacanță sau cota din casa moștenită împreună cu frații tăi. Adu documentele bancare sau actul în care sunt trecute cotele. Păstrează sumele în moneda indicată în documentul original."
+        ],
+        "items": []
+      }
+    ],
+    "tip": "Dacă între timp ți-ai pierdut locul de muncă sau veniturile familiei s-au schimbat mult, întreabă dacă poți solicita „ISEE corrente”. Ai nevoie de un ISEE valabil și trebuie să îndeplinești anumite condiții."
+  },
+  "sources": [
+    {
+      "it": "INPS · Portale unico ISEE e compilazione della DSU",
+      "ro": "INPS · Portalul ISEE și completarea declarației DSU",
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.Portale-unico-ISEE.html"
+    },
+    {
+      "it": "INPS · Come controllare i dati precompilati (PDF)",
+      "ro": "INPS · Cum verifici datele precompletate (PDF)",
+      "url": "https://servizi2.inps.it/servizi/IseePrecompilato/docs/info/Guide/ISEEPrecompilato_Tutorial_Parte3.pdf"
+    }
+  ],
+  "category": 3,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}

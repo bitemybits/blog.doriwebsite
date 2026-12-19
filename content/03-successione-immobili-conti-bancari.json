@@ -1,0 +1,103 @@
+{
+  "id": 3,
+  "it": {
+    "slug": "successione-immobili-conti-bancari",
+    "title": "Successione con immobili e conti bancari, da dove iniziare?",
+    "description": "Come verificare la quota di una casa, richiedere i saldi alla banca e distinguere un conto cointestato da una delega. Un esempio pratico a Moncalieri.",
+    "lead": "Se una persona lascia una casa e un conto corrente, puoi chiedere alla banca la documentazione mentre raccogli gli atti dell’immobile. Per entrambi i beni occorre ricostruire quale parte apparteneva alla persona deceduta alla data della morte.",
+    "sections": [
+      {
+        "title": "Per la casa controlla anche le pertinenze",
+        "paragraphs": [
+          "Parti dall’atto di acquisto, di donazione o dalla precedente successione. Verifica il diritto indicato, per esempio piena proprietà o nuda proprietà, e la quota. Confronta questi dati con la visura catastale, dove trovi il Comune, il foglio, la particella e l’eventuale subalterno.",
+          "Un box o una cantina possono avere identificativi propri. Se nell’atto di acquisto trovi un’autorimessa che manca nella visura che hai in mano, segnalalo prima dell’invio. Potrebbe servire una ricerca separata."
+        ]
+      },
+      {
+        "title": "Quale documento chiedere in banca",
+        "paragraphs": [
+          "Chiedi un prospetto per successione dei rapporti intestati o cointestati alla persona deceduta. Specifica la data del decesso e chiedi quali documenti occorrono per dimostrare di avere titolo alla richiesta."
+        ],
+        "items": [
+          "Verifica che il prospetto riporti i saldi alla data corretta e gli altri titolari.",
+          "Controlla se libretti, depositi e titoli sono inclusi o richiedono un documento a parte.",
+          "Per i rapporti postali chiedi a Poste Italiane la Dichiarazione di Credito, quando prevista."
+        ]
+      },
+      {
+        "title": "Un esempio con un conto cointestato",
+        "paragraphs": [
+          "Immagina che una madre possedesse metà di un appartamento a Moncalieri e avesse un conto cointestato con la figlia, con 24.000 euro al momento del decesso. Per la casa si parte dalla metà della madre. Per il conto, in assenza di accordi diversi o prove contrarie, si presumono quote uguali. La quota della madre sarebbe quindi di 12.000 euro.",
+          "Sono i beni da considerare nella successione. Quanto spetta a ciascun erede è una questione successiva. Se la figlia aveva soltanto una delega a operare, la delega da sola non le attribuiva alcuna quota del saldo."
+        ]
+      },
+      {
+        "title": "I controlli dopo l’invio",
+        "paragraphs": [
+          "Conserva le ricevute e verifica l’esito dell’eventuale voltura catastale. Chiedi alla banca quale attestazione accetta e quali ulteriori documenti richiede per rendere disponibili le somme agli eredi."
+        ]
+      }
+    ],
+    "tip": "Se stai valutando una rinuncia all’eredità o ci sono dubbi sui debiti, confrontati con un notaio o un avvocato prima di disporre dei beni o richiedere una voltura."
+  },
+  "ro": {
+    "slug": "succesiune-imobile-conturi-bancare",
+    "title": "Cum începi o succesiune cu imobile și conturi bancare în Italia?",
+    "description": "Cum verifici cota dintr-o locuință, ce document ceri de la bancă și care este diferența dintre un cont comun și o împuternicire.",
+    "lead": "Dacă persoana decedată a lăsat o locuință și un cont bancar, poți cere documentele de la bancă în timp ce aduni actele imobilului. În ambele cazuri, primul pas este să stabilești ce parte îi aparținea la data decesului.",
+    "sections": [
+      {
+        "title": "Verifică dacă garajul sau boxa apar separat",
+        "paragraphs": [
+          "Caută contractul de vânzare sau de donație ori declarația de succesiune anterioară. Verifică tipul dreptului asupra imobilului, de exemplu proprietate deplină sau nudă proprietate, și cota deținută. Compară datele cu extrasul cadastral italian (visura catastale). Acolo găsești localitatea, numărul foii cadastrale (foglio), parcela (particella) și, dacă există, numărul unității (subalterno).",
+          "Garajul sau boxa pot avea identificatori proprii. Dacă în contract apare un garaj pe care nu îl găsești în extras, semnalează acest lucru înainte de depunere. Poate fi nevoie de o verificare separată."
+        ]
+      },
+      {
+        "title": "Ce document ceri la bancă",
+        "paragraphs": [
+          "Cere o situație întocmită pentru succesiune care să includă toate conturile în care persoana decedată era titular sau cotitular. Precizează data decesului și întreabă ce acte dovedesc dreptul de a solicita documentul."
+        ],
+        "items": [
+          "Verifică dacă soldurile corespund datei decesului și dacă apar ceilalți titulari.",
+          "Întreabă dacă pentru librete, depozite sau titluri de valoare se eliberează documente separate.",
+          "Pentru produsele de la Poste Italiane, cere documentul numit Dichiarazione di Credito, dacă este prevăzut."
+        ]
+      },
+      {
+        "title": "Un exemplu cu un cont comun",
+        "paragraphs": [
+          "O mamă deținea jumătate dintr-un apartament în Moncalieri și avea un cont comun cu fiica ei. La data decesului, soldul era de 24.000 de euro. Pentru apartament se ia în calcul jumătatea mamei. În lipsa unei înțelegeri diferite sau a unor dovezi contrare, se presupune că banii din cont aparțineau în părți egale celor două titulare. Cota mamei ar fi, așadar, de 12.000 de euro.",
+          "Cât îi revine fiecărui moștenitor se stabilește separat. Dacă fiica era doar împuternicită să facă operațiuni în cont, această împuternicire nu îi dădea drept de proprietate asupra banilor."
+        ]
+      },
+      {
+        "title": "Ce verifici după depunere",
+        "paragraphs": [
+          "Păstrează recipisele și verifică dacă s-a făcut actualizarea solicitată în cadastru. Întreabă banca ce dovadă a depunerii declarației acceptă și ce alte documente cere pentru ca moștenitorii să aibă acces la bani."
+        ]
+      }
+    ],
+    "tip": "Dacă te gândești să renunți la moștenire sau ai îndoieli în privința datoriilor, discută cu un notar sau cu un avocat înainte de a dispune de bunuri ori de a cere actualizarea titularilor în cadastru."
+  },
+  "sources": [
+    {
+      "it": "Banca d’Italia – Cosa succede se muore un cointestatario del conto",
+      "ro": "Banca d’Italia – Ce se întâmplă când moare unul dintre titularii unui cont comun",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/cosa-succede-se-uno-dei-titolari-di-un-conto-cointestato-muore/"
+    },
+    {
+      "it": "Poste Italiane – Saldi alla data del decesso e Dichiarazione di Credito",
+      "ro": "Poste Italiane – Solduri la data decesului și Dichiarazione di Credito",
+      "url": "https://www.poste.it/successioni/"
+    },
+    {
+      "it": "Gazzetta Ufficiale – Dati dei beni da indicare nella dichiarazione, art. 29 (PDF)",
+      "ro": "Monitorul Oficial al Italiei – Datele despre bunuri care se trec în declarație, art. 29 (PDF)",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2024/10/02/231/sg/pdf#page=27"
+    }
+  ],
+  "category": 1,
+  "published": "2026-12-19",
+  "updated": "2026-12-19"
+}
